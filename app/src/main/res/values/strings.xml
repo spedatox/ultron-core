@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Ultron Core</string>
+    <!--
+    This string is used for square devices and overridden by hello_world in
+    values-round/strings.xml for round devices.
+    -->
+    <string name="hello_world">From the Square world,\nHello, %1$s!</string>
+    <string name="tile_label">Ders Programı</string>
+    <string name="complication_label">Sonraki Ders</string>
+    <string name="notification_channel_name">Ders Bildirimleri</string>
+    <string name="notification_channel_description">Ders başlangıç bildirimleri</string>
+    <string name="notification_title">Ders Hatırlatması</string>
+    <string name="notification_content">%1$s - %2$s</string>
+    <string name="notification_big_text">Ders: %1$s\nSaat: %2$s\nSınıf: %3$s\nÖğretim Görevlisi: %4$s\n\n10 dakika sonra başlayacak!</string>
+    <string name="no_courses_today">Bugün ders yok</string>
+    <string name="course_now">Şu An</string>
+    <string name="course_next">Sonraki</string>
+    <string name="room">Sınıf</string>
+    <string name="monday">Pazartesi</string>
+    <string name="tuesday">Salı</string>
+    <string name="wednesday">Çarşamba</string>
+    <string name="thursday">Perşembe</string>
+    <string name="friday">Cuma</string>
+    <string name="saturday">Cumartesi</string>
+    <string name="sunday">Pazar</string>
+</resources>

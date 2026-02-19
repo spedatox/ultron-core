@@ -1,0 +1,121 @@
+{
+  "courses": [
+    {
+      "id": "cs101_monday_0900",
+      "name": "Introduction to Programming",
+      "instructor": "Prof. John Smith",
+      "roomNumber": "A-201",
+      "dayOfWeek": "MONDAY",
+      "startTime": "09:00",
+      "endTime": "09:50"
+    },
+    {
+      "id": "cs101_monday_1000",
+      "name": "Introduction to Programming",
+      "instructor": "Prof. John Smith",
+      "roomNumber": "A-201",
+      "dayOfWeek": "MONDAY",
+      "startTime": "10:00",
+      "endTime": "10:50"
+    },
+    {
+      "id": "math201_monday_1300",
+      "name": "Calculus II",
+      "instructor": "Dr. Emily Chen",
+      "roomNumber": "B-105",
+      "dayOfWeek": "MONDAY",
+      "startTime": "13:00",
+      "endTime": "13:50"
+    },
+    {
+      "id": "math201_monday_1400",
+      "name": "Calculus II",
+      "instructor": "Dr. Emily Chen",
+      "roomNumber": "B-105",
+      "dayOfWeek": "MONDAY",
+      "startTime": "14:00",
+      "endTime": "14:50"
+    },
+    {
+      "id": "phys101_tuesday_0900",
+      "name": "Physics I",
+      "instructor": "Dr. Robert Wilson",
+      "roomNumber": "C-310",
+      "dayOfWeek": "TUESDAY",
+      "startTime": "09:00",
+      "endTime": "09:50"
+    },
+    {
+      "id": "phys101_tuesday_1000",
+      "name": "Physics I",
+      "instructor": "Dr. Robert Wilson",
+      "roomNumber": "C-310",
+      "dayOfWeek": "TUESDAY",
+      "startTime": "10:00",
+      "endTime": "10:50"
+    },
+    {
+      "id": "phys101_tuesday_1100",
+      "name": "Physics I",
+      "instructor": "Dr. Robert Wilson",
+      "roomNumber": "C-310",
+      "dayOfWeek": "TUESDAY",
+      "startTime": "11:00",
+      "endTime": "11:50"
+    },
+    {
+      "id": "eng102_wednesday_1300",
+      "name": "Data Structures",
+      "instructor": "Prof. Sarah Davis",
+      "roomNumber": "LAB-220",
+      "dayOfWeek": "WEDNESDAY",
+      "startTime": "13:00",
+      "endTime": "13:50"
+    },
+    {
+      "id": "eng102_wednesday_1400",
+      "name": "Data Structures",
+      "instructor": "Prof. Sarah Davis",
+      "roomNumber": "LAB-220",
+      "dayOfWeek": "WEDNESDAY",
+      "startTime": "14:00",
+      "endTime": "14:50"
+    },
+    {
+      "id": "ba201_thursday_1500",
+      "name": "Business Administration",
+      "instructor": "Dr. Michael Brown",
+      "roomNumber": "D-407",
+      "dayOfWeek": "THURSDAY",
+      "startTime": "15:00",
+      "endTime": "15:50"
+    },
+    {
+      "id": "ba201_thursday_1600",
+      "name": "Business Administration",
+      "instructor": "Dr. Michael Brown",
+      "roomNumber": "D-407",
+      "dayOfWeek": "THURSDAY",
+      "startTime": "16:00",
+      "endTime": "16:50"
+    },
+    {
+      "id": "stat101_friday_1000",
+      "name": "Statistics I",
+      "instructor": "Dr. Lisa Anderson",
+      "roomNumber": "B-217",
+      "dayOfWeek": "FRIDAY",
+      "startTime": "10:00",
+      "endTime": "10:50"
+    },
+    {
+      "id": "stat101_friday_1100",
+      "name": "Statistics I",
+      "instructor": "Dr. Lisa Anderson",
+      "roomNumber": "B-217",
+      "dayOfWeek": "FRIDAY",
+      "startTime": "11:00",
+      "endTime": "11:50"
+    }
+  ]
+}
